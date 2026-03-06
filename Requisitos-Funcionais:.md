@@ -49,14 +49,14 @@ Então o sistema deve enviar um lembrete ao responsável.
 Quando ele enviar uma orientação ao cuidador
 Então o sistema deve registrar e exibir a orientação.
 
-RNF1 - Não Funcional – Limitação de diagnóstico.
+### RNF1 - Não Funcional – Limitação de diagnóstico.
 
 O sistema não deve realizar diagnósticos médicos.
 
-RNF2 - Não Funcional - Limitação de automação clínica.
+### RNF2 - Não Funcional - Limitação de automação clínica.
 
 O sistema não deve automatizar decisões clínicas ou tratamentos.
 
-RNF3 - Não Funcional - Limitação de serviços externos.
+### RNF3 - Não Funcional - Limitação de serviços externos.
 
 O sistema não deve realizar compras ou entregas de medicamentos.
