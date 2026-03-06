@@ -1,0 +1,6 @@
+*** Estruturar um sistema de gestão compartilhada:** Permitir o acesso multiusuário para que diferentes familiares e cuidadores possam interagir com as informações do paciente em tempo real.
+*** Automatizar o controle de cronogramas:** Implementar um mecanismo de notificações e alertas para assegurar a pontualidade na administração de medicamentos e no comparecimento a consultas e exames.
+*** Centralizar o prontuário de informações:** Oferecer um repositório digital para o armazenamento de histórico clínico, resultados de exames e registros de saúde, facilitando a consulta rápida em situações de emergência ou rotina.
+*** Monitorar o status das atividades:** Criar um fluxo de checagem (check-list) de tarefas diárias que permita a visualização clara do que já foi realizado, evitando a duplicidade de ações ou omissões no cuidado.
+*** Garantir a usabilidade e acessibilidade:** Desenvolver uma interface intuitiva que minimize a curva de aprendizado para usuários de diferentes níveis de literacia digital, focando na agilidade do dia a dia.
+*** Promover a transparência na comunicação:** Estabelecer um canal de registro de observações e ocorrências diárias (sinais vitais, intercorrências ou humor), mantendo todos os responsáveis cientes do estado atual do familiar.
