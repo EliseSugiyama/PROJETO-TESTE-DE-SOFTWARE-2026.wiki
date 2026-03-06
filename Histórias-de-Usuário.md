@@ -1,0 +1,4 @@
+* **Como** membro da família **quero** consultar os detalhes da próxima consulta **para** entender rapidamente o compromisso.
+* **Como** membro da família **quero** editar os detalhes da consulta (dia, horário, tipo, especialidade, nome do médico e se há exames pendentes) **para** manter as informações atualizadas em caso de imprevistos.
+* **Como** membro da família **quero** mudar o status da consulta (agendada, confirmada, cancelada, realizada) **para** manter a família informada sobre seu progresso.
+* **Como** membro da família **quero** alterar o responsável pelo paciente **para** delegar quem acompanha a consulta.
