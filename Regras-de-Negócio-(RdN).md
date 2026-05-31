@@ -1,22 +1,10 @@
-Ao definir o produto foram identificados estas Regras de Negócio (RdN):
-### RdN: O que faz?
-* Permite marcação de tarefas médicas;
-* Permite definir data e hora das tarefas por meio de calendário;
-* Permite acompanhar o andamento das tarefas (a fazer/pendente/concluído);
-* Permite enviar lembretes de tarefas registradas;
-* Permite acompanhamento entre familiares e profissionais da saúde;
-* Permite que profissionais enviem orientações e sugestões para os cuidadores;
-* Permite descrição das tarefas.
-
-### RdN: O que não faz?
-* Não é automatizado, o sistema não faz automatização de tarefas;
-* Não faz agendamentos;
-* Não faz compras ou entregas de medicamentos;
-* Não faz diagnóstico médico;
-* Não substitui acompanhamento médico profissional;
-* Não automatiza decisões clínicas e tratamentos.
-
-### O que pode fazer futuramente?
-* Permitir marcar responsáveis para o auxílio das tarefas do paciente;
-* Permitir integrar localização de hospitais, clínicas, laboratórios, farmácias, entre outros;
-* Permitir a interação entre cuidadores e profissionais mediante comentários/chat.
+RdN1: A marcação de tarefas médicas é permitida sem profissionais cadastrados (mas é sugerido que estejam);
+RdN2: Para a tarefa ser salva ela precisa ter título e tipo, o restante dos campos são opcionais;
+RdN3: Quando usuário salva tarefa ela automaticamente fica no status “a fazer”;
+RdN4: Quando usuário clica em “concluir” o status sai de “a fazer” para “feito”;
+RdN5: Quando a data do evento passa o status sai de “a fazer” para “pendente”;
+RdN6: Usuários, observadores e profissionais não cadastrados não podem assistir a rotina ou cenário do paciente;
+RdN7: O sistema não pode permitir agendamento de eventos em datas passadas;
+RdN8: Os lembretes devem ser enviados um 1 dia, 1 hora e 30 minutos antes das tarefas;
+RdN9: O sistema deve avisar aos usuários que não prescreve diagnósticos médicos;
+RdN10: O sistema deve avisar aos usuários que não substitui acompanhamento médico;
