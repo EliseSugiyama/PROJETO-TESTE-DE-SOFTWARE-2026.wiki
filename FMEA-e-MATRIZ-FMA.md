@@ -19,7 +19,7 @@ Ações de controle baseadas em teste para os modos de falha identificados na an
  
 ---
  
-# TF1 — Teste de persistência de edição
+***TF1 — Teste de persistência de edição***
  
 **Modo de falha controlado:** Alterações na consulta não salvas após confirmação (RF2) — prioridade alta (S=8).
  
@@ -27,7 +27,7 @@ Ações de controle baseadas em teste para os modos de falha identificados na an
  
 ---
  
-# TF2 — Teste de integração criação × listagem
+***TF2 — Teste de integração criação × listagem***
  
 **Modo de falha controlado:** Tarefa médica não exibida na listagem após ser criada (RF4) — prioridade alta (S=8).
  
@@ -35,7 +35,7 @@ Ações de controle baseadas em teste para os modos de falha identificados na an
  
 ---
  
-# TF3 — Teste de validação de data e hora
+***TF3 — Teste de validação de data e hora***
  
 **Modo de falha controlado:** Data ou hora da tarefa salva incorretamente (RF6) — prioridade alta (S=8).
  
@@ -43,7 +43,7 @@ Ações de controle baseadas em teste para os modos de falha identificados na an
  
 ---
  
-# TF4 — Teste de disparo de lembrete
+***TF4 — Teste de disparo de lembrete***
  
 **Modo de falha controlado:** Lembrete de tarefa não enviado no horário agendado (RF7) — prioridade alta (S=9).
  
@@ -51,7 +51,7 @@ Ações de controle baseadas em teste para os modos de falha identificados na an
  
 ---
  
-# TF5 — Teste de transição de status
+***TF5 — Teste de transição de status***
  
 **Modo de falha controlado:** Transição de status inválida permitida (RF3) — prioridade média (S=6).
  
@@ -59,7 +59,7 @@ Ações de controle baseadas em teste para os modos de falha identificados na an
  
 ---
  
-# TF6 — Teste de renderização da listagem de tarefas
+***TF6 — Teste de renderização da listagem de tarefas***
  
 **Modo de falha controlado:** Tarefas do paciente não exibidas na tela (RF4) — prioridade alta (S=9).
  
