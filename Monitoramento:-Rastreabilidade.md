@@ -10,7 +10,7 @@
 | R4 | RF6 — Definir data e hora das tarefas |
 | R5 | RF7 — Enviar lembretes de tarefas |
  
-***Modos de Falha***
+**Modos de Falha**
  
 | Código | Modo de Falha |
 |--------|---------------|
