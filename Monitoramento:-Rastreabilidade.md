@@ -1,8 +1,6 @@
 # Monitoramento: Rastreabilidade
  
-## Índices
- 
-### Requisitos
+***Requisitos***
  
 | Código | Requisito |
 |--------|-----------|
@@ -12,7 +10,7 @@
 | R4 | RF6 — Definir data e hora das tarefas |
 | R5 | RF7 — Enviar lembretes de tarefas |
  
-### Modos de Falha
+***Modos de Falha***
  
 | Código | Modo de Falha |
 |--------|---------------|
@@ -23,7 +21,7 @@
 | F5 | Transição de status inválida permitida |
 | F6 | Tarefas do paciente não exibidas na tela |
  
-### Testes de Aceite
+***Testes de Aceite***
  
 | Código | Descrição |
 |--------|-----------|
@@ -34,7 +32,7 @@
 | T5 | Verificar recebimento de lembrete pelo responsável |
 | T6 | Verificar listagem completa de tarefas do paciente |
  
-### Testes de Controle de Falha
+***Testes de Controle de Falha***
  
 | Código | Modo de Falha Relacionado |
 |--------|---------------------------|
@@ -60,7 +58,7 @@
 | R | Reprovado |
 | - | Não se aplica |
  
-### Testes de Aceite × Requisitos
+***Testes de Aceite × Requisitos***
  
 | Teste | R1 | R2 | R3 | R4 | R5 |
 |-------|----|----|----|----|-----|
@@ -71,7 +69,7 @@
 | T5 | - | - | - | - | P |
 | T6 | - | - | P | - | - |
  
-### Testes de Controle × Modos de Falha
+***Testes de Controle × Modos de Falha***
  
 | Teste | F1 | F2 | F3 | F4 | F5 | F6 |
 |-------|----|----|----|----|----|----|
