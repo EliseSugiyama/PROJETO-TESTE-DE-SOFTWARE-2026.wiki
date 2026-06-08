@@ -14,7 +14,7 @@ Os casos foram derivados dos Requisitos Funcionais (RF), Regras de Negócio (RdN
 |---|---|---|---|
 | [CT-001](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Casos-de-Teste#ct-001--cadastro-com-dados-v%C3%A1lidos) | Cadastro com dados válidos | Partição de Equivalência | Teste de Aceite |
 | [CT-002](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Casos-de-Teste#ct-002--cadastro-com-e-mail-j%C3%A1-existente) | Cadastro com e-mail já existente | Partição de Equivalência | Controle de Falha |
-| [CT-003](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Casos-de-Teste#ct-003--cadastro-com-senha-abaixo-do-m%C3%ADnimo)(CT-003-Cadastro-Senha-Curta) | Cadastro com senha abaixo do mínimo | Análise de Valor de Borda | Controle de Falha |
+| [CT-003](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Casos-de-Teste#ct-003--cadastro-com-senha-abaixo-do-m%C3%ADnimo) | Cadastro com senha abaixo do mínimo | Análise de Valor de Borda | Controle de Falha |
 | [CT-004](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Casos-de-Teste#ct-004--cadastro-com-senha-no-limite-m%C3%ADnimo-exato) | Cadastro com senha no limite mínimo exato | Análise de Valor de Borda | Teste de Aceite |
 | [CT-005](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Casos-de-Teste#ct-005--login-com-credenciais-v%C3%A1lidas) | Login com credenciais válidas | Partição de Equivalência | Teste de Aceite |
 | [CT-006](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Casos-de-Teste#ct-006--login-com-senha-incorreta) | Login com senha incorreta | Partição de Equivalência | Controle de Falha |
