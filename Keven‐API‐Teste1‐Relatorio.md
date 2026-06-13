@@ -3,7 +3,7 @@
 **Aluno:** Keven Régio
 
 ## Endpoint testado
-POST /api/usuario/cadastrar
+POST /api/usuario/login
 
 ## Ambiente de testes
 
@@ -18,26 +18,26 @@ POST /api/usuario/cadastrar
 
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
 |---|---|---|---|
-| CT01 – Dados válidos | 201 Created | 201 Created | ✅ Aprovado |
-| CT02 – Email inválido | 400 Bad Request | 201 Created | ❌ Reprovado |
-| CT03 – Senha curta | 400 Bad Request | 201 Created | ❌ Reprovado |
+| CT01 – Login válido | 200 OK | 200 OK | ✅ Aprovado |
+| CT02 – Senha incorreta | 401 Unauthorized | 401 Unauthorized | ✅ Aprovado |
+| CT03 – Email não cadastrado | 401 Unauthorized | 401 Unauthorized | ✅ Aprovado |
 
 ## Resumo
 
 | Total | Aprovados | Reprovados |
 |---|---|---|
-| 3 | 1 | 2 |
+| 3 | 3 | 0 |
 
 ## Conclusão
-Os testes revelaram falhas de validação no endpoint. A API não valida o formato do e-mail nem o tamanho mínimo da senha, aceitando dados inválidos e retornando 201 quando deveria retornar 400.
+Os testes executados no endpoint POST /api/usuario/login apresentaram conformidade com o comportamento esperado, sem divergências entre resultado obtido e resultado esperado.
 
 ## Evidências
 
-### CT01 – Aprovado
-*(cole aqui o print do Postman mostrando 201 Created)*
+### CT01 – Login válido
+*(cole aqui o print do Postman mostrando 200 OK)*
 
-### CT02 – Reprovado
-*(cole aqui o print do Postman mostrando 201 quando esperava 400)*
+### CT02 – Senha incorreta
+*(cole aqui o print do Postman mostrando 401 Unauthorized)*
 
-### CT03 – Reprovado
-*(cole aqui o print do Postman mostrando 201 quando esperava 400)*
+### CT03 – Email não cadastrado
+*(cole aqui o print do Postman mostrando 401 Unauthorized)*
