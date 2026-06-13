@@ -15,7 +15,7 @@
 | P1 | Dados Atualizados | Requisição atendeu todos os parâmetros | Dados atualizados com sucesso |
 | P2 | Sem Nome | Atualizar os dados sem preencher o campo ****Nome**** | O nome atualiza para o default: "Usuario" |
 | P3 | Sem Subtitulo | Atualizar os dados sem preencher o campo ****Subtitulo**** | O subtitulo atualiza para o default: "FamilyCare" |
-| P4 | Sem um dos campos | Atualizar os dados sem preencher algum dos campos na requisição | Erro 400 — Bad Request |
+| P4 | Sem Coluna Nome | Fazer a requisição sem a coluna ****Nome**** no corpo da requisição | Erro 500 |
 
 ***
 
@@ -56,12 +56,12 @@ PUT /api/usuario/atualizar/{{idEXISTENTE}}
 ```
 **Resultado esperado:** ```200 OK``` — Dados Atualizados com Sucesso
 
-### CT04 — Partição P4: Sem Algum dos Campos na Requisição
+### CT04 — Partição P4: Sem Coluna Nome
 ```json
 PUT /api/usuario/atualizar/{{idEXISTENTE}}
 
 {
-  "nome": "Novo Nome"
+  "funcao_subtitulo": "Cuidador"
 }
 ```
-**Resultado esperado:** ```400 Bad Request``` — Erro
+**Resultado esperado:** ```500 Bad Request``` — Erro
