@@ -10,7 +10,7 @@
 ## Caso de Teste 01 — Consulta Deletada
 ### Requisição 
 ****Method:**** `DELETE`
-****URL:**** `{{baseUrl}}/consulta/{{idEXISTENTE}}
+****URL:**** `{{baseUrl}}/api/consulta/{{idEXISTENTE}}
 ### Testes (Postman - Teste)
 ```javascript
 pm.test("Status code deve ser 204", function() {
@@ -24,7 +24,7 @@ pm.expect(pm.response.text()).to.eql("");
 ## Caso de Teste 02 — Consulta Não Encontrada
 ### Requisição 
 ****Method:**** `DELETE`
-****URL:**** {{baseUrl}}/consulta/{{idINEXISTENTE}}
+****URL:**** {{baseUrl}}/api/consulta/{{idINEXISTENTE}}
 ### Testes (Postman - Teste)
 ```javascript
 pm.test("Status code deve ser 404", function() {
