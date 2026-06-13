@@ -57,3 +57,13 @@ CT03 - Login com email nao cadastrado
 ```
 
 ## Comando de execução
+
+python -m robot login.robot
+
+## Resultado da execução
+
+<img width="957" height="351" alt="image" src="https://github.com/user-attachments/assets/6a24e64e-3d4d-4744-8043-20caa5d5c5b9" />
+
+## Desafios e decisões técnicas
+
+.
