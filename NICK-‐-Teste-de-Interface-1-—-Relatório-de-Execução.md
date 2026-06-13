@@ -15,7 +15,7 @@ Alteração de status da consulta (RF3)
 | Ambiente          | Local (localhost)                 |
 | URL               | `http://localhost:3000`           |
 | Data de execução  | 12/06/2026                        |
-| Executor          | [seu nome]                        |
+| Executor          | Nicholas                          |
  
 ---
  
