@@ -23,9 +23,9 @@
 ## Arquivos de Evidência da Execução
 | Arquivo | Descrição | Link |
 | :--: | :-- | :--: |
-| report.html | Resumo executivo da execução dos testes |  |
-| log.html | Log detalhado da execução dos testes |  |
-| output.xml | Resultado bruto da execução dos testes |  |
+| report.html | Resumo executivo da execução dos testes | [report.html](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/blob/main/PROJETO/testes-elise/report.html) |
+| log.html | Log detalhado da execução dos testes | [log.html](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/blob/main/PROJETO/testes-elise/log.html) |
+| output.xml | Resultado bruto da execução dos testes | [output.xml](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/blob/main/PROJETO/testes-elise/output.xml) |
 
 ***
 
