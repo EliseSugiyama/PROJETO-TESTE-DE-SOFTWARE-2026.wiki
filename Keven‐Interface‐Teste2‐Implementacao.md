@@ -85,20 +85,11 @@ CT02 - Atualizar perfil com nome vazio
 
 python -m robot perfil.robot
 
-Resultado da execução
+## Resultado da execução
 
-==============================================================================
-Perfil
-==============================================================================
-CT01 - Atualizar perfil com dados validos                             | PASS |
-------------------------------------------------------------------------------
-CT02 - Atualizar perfil com nome vazio                                | PASS |
-------------------------------------------------------------------------------
-Perfil                                                                | PASS |
-2 tests, 2 passed, 0 failed
-==============================================================================
+<img width="956" height="312" alt="image" src="https://github.com/user-attachments/assets/7a0905be-618c-41ef-9e4f-c17caefbdd37" />
 
-Desafios e decisões técnicas
+## Desafios e decisões técnicas
 
 1. Popup nativo do Chrome bloqueando a automação
 
