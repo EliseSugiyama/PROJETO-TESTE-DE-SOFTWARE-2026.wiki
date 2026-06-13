@@ -1,6 +1,6 @@
 # Teste de Interface 1 — Modelagem
 ## Interface:
-<img width="1065" height="783" alt="Tela_de_login" src="https://github.com/user-attachments/assets/50cf80f9-a146-4de9-a6de-ea23bbf01208" />
+<img width="730" height="783" alt="Tela_de_login" src="https://github.com/user-attachments/assets/95fabfa3-9a51-489d-b8f5-5542f55f4ba7" />
 
 ***
 ## Tabela de Decisão
