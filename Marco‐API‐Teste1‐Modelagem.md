@@ -6,9 +6,9 @@
  
 ## Técnica Particionamento de Equivalência
  
-| Índice | Partição           | Descrição                                                              | Resultado Esperado              |
-|--------|--------------------|------------------------------------------------------------------------|---------------------------------|
-| P1     | P1    | Campo preenchido corretamente | Consulta criada com sucesso|
+| Índice | Partição           | Descrição        | Resultado Esperado   |
+|--------|--------------------|----------------------------------------|---------------------------------|
+| P1     | Campo preenchido corretamente | Consulta criada com sucesso|
 | P2     | Responsável ausente    | Campo não enviado| Consulta criada com sucesso|
 | P3     | Responsável vazio     | Campo enviado vazio | Consulta criada com sucesso | 
 ---
