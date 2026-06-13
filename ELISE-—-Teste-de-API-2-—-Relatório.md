@@ -20,11 +20,13 @@
 | Status | ****Aprovado**** |
 
 ### Evidência
-<img width="1442" height="526" alt="Dados_atualizados_sucesso" src="https://github.com/user-attachments/assets/56c63cb3-aac4-4eb9-b044-51f11141aa67" />
+<img width="1201" height="498" alt="atualiza_dados" src="https://github.com/user-attachments/assets/a9e9e7ec-a8a6-4a13-9fda-e0b6a3b211d5" />
 
 ***
 
-<img width="1446" height="518" alt="Dados_atualizados_sucesso_2" src="https://github.com/user-attachments/assets/27a29385-1c12-41e0-b187-ca618fe25c56" />
+<img width="1201" height="498" alt="atualiza_dados_2" src="https://github.com/user-attachments/assets/6e12381c-20f0-4181-827f-6ce0037a4c2c" />
+
+***
 
 ### CT02 — Nome Vazio
 | Campo | Valor |
@@ -34,11 +36,43 @@
 | Status | ****Aprovado**** |
 
 ### Evidência 
-
+<img width="1167" height="513" alt="nome_vazio" src="https://github.com/user-attachments/assets/0f782ec8-4645-4621-a1f6-9f5b5a9b367e" />
 
 ***
 
-<img width="1437" height="537" alt="deletar_consulta_nao_encontrada(2)" src="https://github.com/user-attachments/assets/a891e6dd-95ce-4539-9e2c-f55f2fd66441" />
+<img width="1167" height="504" alt="nome_vazio_2" src="https://github.com/user-attachments/assets/53251995-f1d6-47cb-a9b0-b37a55a868e4" />
+
+***
+
+### CT03 — Subtitulo Vazio
+| Campo | Valor |
+| :---: | :---: |
+| Resultado Esperado | 200 — OK |
+| Resultado Obtido | 200  — OK | 
+| Status | ****Aprovado**** |
+
+### Evidência 
+<img width="1201" height="514" alt="subtitulo_vazio" src="https://github.com/user-attachments/assets/cb3be873-abcf-4da1-adb5-8ed46ffbe2d5" />
+
+***
+
+<img width="1198" height="527" alt="subtitulo_vazio_2" src="https://github.com/user-attachments/assets/d476bc62-7579-457b-983f-43fd2b41826c" />
+
+***
+
+### CT04 — Sem Coluna Nome
+| Campo | Valor |
+| :---: | :---: |
+| Resultado Esperado | 500 — Internal Server Error |
+| Resultado Obtido | 500  — Internal Server Error | 
+| Status | ****Aprovado**** |
+
+### Evidência 
+<img width="1198" height="515" alt="sem_coluna_nome" src="https://github.com/user-attachments/assets/25b1592b-5fff-4ce4-9f3f-cce1381acfd4" />
+
+***
+
+<img width="1198" height="515" alt="sem_coluna_nome_2" src="https://github.com/user-attachments/assets/03357328-578b-487a-8192-0bcfbd95d120" />
 
 ***
 
@@ -50,4 +84,4 @@
 ***
 
 ## Conclusão 
-Os testes executados para o endpoint `DELETE /consultas/:id` apresentaram conformidade com o comportamento esperado. Todas as partições de equivalência foram cobertas — tanto os casos válidos (consulta deletada com sucesso) quanto os inválidos (consulta inexistente) — sem divergências entre resultado esperado e resultado obtido.
+Os testes executados para o endpoint `PUT /api/usuario/atualizar/:id` apresentaram conformidade com o comportamento esperado. Todas as partições de equivalência foram cobertas — tanto os casos válidos (alteração de dados bem sucedida) quanto os inválidos (falha na requisição) — sem divergências entre resultado esperado e resultado obtido.
