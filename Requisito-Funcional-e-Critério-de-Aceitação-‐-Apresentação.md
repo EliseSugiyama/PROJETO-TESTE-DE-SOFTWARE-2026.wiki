@@ -1,6 +1,7 @@
 # Requisito Funcional 
 ## RF3 - Alterar status da consulta - HU3
-****Dado**** que existe uma consulta registrada <br>
+****Dado**** que o usuário está logado no sistema
+****E**** existe uma consulta registrada
 ****Quando**** o membro da família alterar o status da consulta <br>
 ****Então**** o sistema deve atualizar o status da consulta no sistema
 
