@@ -5,7 +5,7 @@
 - [Persona e HU](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Persona-e-HU-‐-Apresentação)
 - [Requisito Funcional, Critério de Aceitação e Plano de Qualidade](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Requisito-Funcional-e-Critério-de-Aceitação-‐-Apresentação)
 - [FMEA e MATRIZ FMA](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/FMEA-e-MATRIZ-FMA)
-- [PE, BVA, TD](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Modelagem)
+- [Modelagem: PE, BVA, TD](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Modelagem)
 - [Casos de Testes](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Casos-de-Teste)
 - [Teste de API - Modelagem](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/NICK-%E2%80%90-Teste-de-API-1-%E2%80%94-Modelagem)
 - [Teste de API - Implementação](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/NICK--%E2%80%90--Teste-de-API-1-%E2%80%94-Implementa%C3%A7%C3%A3o-no-Postman)
