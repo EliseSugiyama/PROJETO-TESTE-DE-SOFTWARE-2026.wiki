@@ -10,3 +10,9 @@
 ## Critério de Aceitação 
 - O usuário deve poder marcar a consulta como feito.
 - O usuário deve poder desfazer a conclusão.
+
+***
+
+## Plano de Qualidade: Atributo de Qualidade
+`Eficiência de Desempenho` → oferece tempo de resposta menor que 2 segundo em dispositivos de médio a bom processamento.
+- Métricas utilizadas: tempo de resposta (tempo que o sistema leva para cumprir uma função). Testada através de testes manuais e com plataformas de teste de código.
