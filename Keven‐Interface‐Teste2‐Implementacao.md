@@ -82,3 +82,5 @@ CT02 - Atualizar perfil com nome vazio
 ```
 
 ## Comando de execução
+
+python -m robot login.robot
