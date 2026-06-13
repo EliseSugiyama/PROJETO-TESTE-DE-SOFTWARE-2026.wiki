@@ -1,4 +1,4 @@
-# Navegação
+# Apresentação
 - [Objetivo Geral](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Objetivo-Geral)
 - [3 Objetivos Específicos](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Objetivo-Específico-‐-Apresentação)
 - [Regras de Negócio](https://github.com/EliseSugiyama/PROJETO-TESTE-DE-SOFTWARE-2026/wiki/Regras-de-Negócio-(RdN))
