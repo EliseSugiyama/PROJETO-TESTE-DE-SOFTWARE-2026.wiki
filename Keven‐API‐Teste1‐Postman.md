@@ -3,7 +3,7 @@
 **Aluno:** Keven Régio
 
 ## Endpoint
-POST http://localhost:3000/api/usuario/cadastrar
+POST http://localhost:3000/api/usuario/login
 
 ## Configuração
 
@@ -13,12 +13,11 @@ POST http://localhost:3000/api/usuario/cadastrar
 
 **Autenticação:** Não aplicável.
 
-## CT01 – Dados válidos
+## CT01 – Login válido
 
 **Body:**
 ```json
 {
-  "nome": "Lucia",
   "email": "lucia2@gmail.com",
   "senha": "123456"
 }
@@ -26,43 +25,41 @@ POST http://localhost:3000/api/usuario/cadastrar
 
 **Script (Tests):**
 ```javascript
-pm.test("Status code deve ser 201", function () {
-    pm.response.to.have.status(201);
+pm.test("Status code deve ser 200", function () {
+    pm.response.to.have.status(200);
 });
 ```
 
-## CT02 – Email inválido
+## CT02 – Senha incorreta
 
 **Body:**
 ```json
 {
-  "nome": "Vic",
-  "email": "vic2gmail.com",
+  "email": "lucia2@gmail.com",
+  "senha": "senhaerrada"
+}
+```
+
+**Script (Tests):**
+```javascript
+pm.test("Status code deve ser 401", function () {
+    pm.response.to.have.status(401);
+});
+```
+
+## CT03 – Email não cadastrado
+
+**Body:**
+```json
+{
+  "email": "naoexiste@gmail.com",
   "senha": "123456"
 }
 ```
 
 **Script (Tests):**
 ```javascript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
-});
-```
-
-## CT03 – Senha curta
-
-**Body:**
-```json
-{
-  "nome": "Lucia",
-  "email": "lucia3@gmail.com",
-  "senha": "123"
-}
-```
-
-**Script (Tests):**
-```javascript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
+pm.test("Status code deve ser 401", function () {
+    pm.response.to.have.status(401);
 });
 ```
