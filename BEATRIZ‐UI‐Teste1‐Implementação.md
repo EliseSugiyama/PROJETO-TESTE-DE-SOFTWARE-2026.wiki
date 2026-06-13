@@ -2,7 +2,8 @@
 ### Arquivo
 cadastro.robot
 ### Comando de execução
-`robot cadastro.robot` 
+`robot cadastro.robot`
+ 
 Localizadores utilizados
 Elemento|Localizador
 ---|---
