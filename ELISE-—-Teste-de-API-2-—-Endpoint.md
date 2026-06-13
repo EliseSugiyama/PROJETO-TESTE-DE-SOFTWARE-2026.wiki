@@ -22,6 +22,11 @@ PUT /api/usuario/atualizar/:1
 }
 ```
 ****Resposta Esperada:**** `200 OK`
+```json
+{
+    "sucesso": true
+}
+```
 
 ***
 
@@ -35,6 +40,12 @@ PUT /api/usuario/atualizar/1
 }
 ```
 **Resultado esperado:** ```200 OK```
+```json
+{
+    "sucesso": true
+}
+```
+***
 
 ### CT03 — Sem Subtitulo
 ```json
@@ -46,6 +57,12 @@ PUT /api/usuario/atualizar/1
 }
 ```
 **Resultado esperado:** ```200 OK``` 
+```json
+{
+    "sucesso": true
+}
+```
+***
 
 ### CT04 — Sem Algum dos Campos na Requisição
 ```json
