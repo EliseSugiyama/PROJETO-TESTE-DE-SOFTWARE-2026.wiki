@@ -84,3 +84,30 @@ CT02 - Atualizar perfil com nome vazio
 ## Comando de execução
 
 python -m robot perfil.robot
+
+Resultado da execução
+
+==============================================================================
+Perfil
+==============================================================================
+CT01 - Atualizar perfil com dados validos                             | PASS |
+------------------------------------------------------------------------------
+CT02 - Atualizar perfil com nome vazio                                | PASS |
+------------------------------------------------------------------------------
+Perfil                                                                | PASS |
+2 tests, 2 passed, 0 failed
+==============================================================================
+
+Desafios e decisões técnicas
+
+1. Popup nativo do Chrome bloqueando a automação
+
+O Gerenciador de Senhas do Google exibia um popup alertando sobre senha encontrada em vazamento de dados. Esse popup bloqueava o clique nos elementos da página, impedindo que o formulário fosse submetido.
+
+Solução: Foi criada a keyword Abrir Chrome Sem Popups, que configura o Chrome via ChromeOptions desativando o gerenciador de senhas antes de abrir o browser.
+
+2. Alert assíncrono não capturado a tempo
+
+O botão "Salvar" dispara uma chamada assíncrona à API (async/await) antes de exibir o alert de sucesso. O Robot tentava capturar o alert imediatamente após o clique, antes da API responder, resultando em Alert not found.
+
+Solução: Foi adicionado Sleep 3s após o clique para aguardar a resposta da API, e o Handle Alert foi configurado com timeout=10s para garantir uma janela de espera suficiente.
