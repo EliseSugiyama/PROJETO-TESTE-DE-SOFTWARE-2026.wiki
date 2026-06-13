@@ -8,7 +8,7 @@
 | :---: | :---: | :---: | :---: | 
 | R1 — E-mail Preenchido | S | N | S | 
 | R2 — Senha Preenchida | S | S | N |
-| Resultado Esperado | Login Realizado | Campo "Nome" Vazio | Campo "Senha" Vazio | 
+| Resultado Esperado | Login Realizado | Campo "Email" Vazio | Campo "Senha" Vazio | 
 
 ## Casos de Teste Derivados da Tabela de Decisão
 ### CT01 — Validação da Regra R1
