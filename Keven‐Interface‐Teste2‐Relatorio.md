@@ -19,7 +19,7 @@ python -m robot perfil.robot
 
 ## Resultados
 
-| Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
+| Caso de Teste | Resultado Esperado | Status |
 |---|---|---|---|
 | CT01 – Dados válidos | alerta com mensagem "Perfil atualizado com sucesso!" | Aprovado |
 | CT02 – Nome vazio | aviso indicando campo com mensagem: "Preencha este campo." | Aprovado |
