@@ -12,8 +12,8 @@ Tela de configuração — http://localhost:3000/configuracoes
 
 | Caso de Teste | Partição | Descrição | Resultado Esperado |
 |---|---|---|---|
-| CT1 | Válida | Dados válidos | Atualizar dados no banco |
-| CT2 | Inválida | Nome vazio | Incapaz de salvar dados |
+| CT1 | Válida | Dados válidos | alerta com mensagem "Perfil atualizado com sucesso!" |
+| CT2 | Inválida | Nome vazio | aviso indicando campo com mensagem: "Preencha este campo." |
 
 ## CT01 – Dados válidos
 
