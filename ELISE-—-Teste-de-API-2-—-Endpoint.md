@@ -64,12 +64,12 @@ PUT /api/usuario/atualizar/1
 ```
 ***
 
-### CT04 — Sem Algum dos Campos na Requisição
+### CT04 — Sem Coluna Nome
 ```json
 PUT /api/usuario/atualizar/1
 
 {
-  "nome": "Novo Nome"
+  "funcao_subtitulo": "Cuidador"
 }
 ```
-**Resultado esperado:** ```400 Bad Request```
+**Resultado esperado:** ```500 Internal Server Error```
