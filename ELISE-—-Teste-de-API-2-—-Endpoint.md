@@ -1,4 +1,4 @@
-# Teste de API 1 — Documentação do Endpoint
+# Teste de API 2 — Documentação do Endpoint
 ## Endpoint
 `PUT /api/usuario/atualizar/:id`
 
