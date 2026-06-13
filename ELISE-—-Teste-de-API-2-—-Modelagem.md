@@ -11,7 +11,7 @@
 ## Partições de Equivalência — Atualizar Dados
 
 | Índice | Partição | Descrição | Resultado Esperado |
-| :--- | :---: | :---: | ---: |
+| :---: | :---: | :---: | :---: |
 | P1 | Dados Atualizados | Requisição atendeu todos os parâmetros | Dados atualizados com sucesso |
 | P2 | Sem Nome | Atualizar os dados sem preencher o campo ****Nome**** | O nome atualiza para o default: "Usuario" |
 | P3 | Sem Subtitulo | Atualizar os dados sem preencher o campo ****Subtitulo**** | O subtitulo atualiza para o default: "FamilyCare" |
