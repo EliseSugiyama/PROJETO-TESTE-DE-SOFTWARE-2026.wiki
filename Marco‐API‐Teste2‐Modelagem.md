@@ -20,15 +20,10 @@
 
 
 ```
-
-
-
-  
-  {
-  "email": "marco@email.com",
-  "senha": "senhaCerta"
+{
+"email": "marco@email.com",
+"senha": "senhaCerta"
 }
-
 
 ```
  ### Resultado Esperado
