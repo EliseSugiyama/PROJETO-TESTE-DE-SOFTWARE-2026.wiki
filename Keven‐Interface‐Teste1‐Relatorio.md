@@ -21,9 +21,9 @@ python -m robot login.robot
 
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
 |---|---|---|---|
-| CT01 – Login com credenciais válidas | Redirecionado para o painel | Redirecionado para o painel | ✅ Aprovado |
-| CT02 – Login com senha incorreta | Alert de erro exibido | Alert de erro exibido | ✅ Aprovado |
-| CT03 – Login com email não cadastrado | Alert de erro exibido | Alert de erro exibido | ✅ Aprovado |
+| CT01 – Login com credenciais válidas | Redirecionado para o painel | Redirecionado para o painel | Aprovado |
+| CT02 – Login com senha incorreta | Alert de erro exibido | Alert de erro exibido | Aprovado |
+| CT03 – Login com email não cadastrado | Alert de erro exibido | Alert de erro exibido | Aprovado |
 
 ## Resumo
 
