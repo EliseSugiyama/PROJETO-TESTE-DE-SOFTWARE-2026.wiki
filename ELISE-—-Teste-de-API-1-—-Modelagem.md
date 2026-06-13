@@ -19,19 +19,24 @@
 
 ## Casos de Teste Derivados
 ### CT01 — Partição P1: Consulta Deletada
-`DELETE /api/consulta/:1
+```json
+DELETE /api/consulta/:1
 
 {
 
-}`
+}
+```
+
 **Resultado esperado:** ```204 No Content``` — Consulta deletada com sucesso
 
 ***
 
 ### CT02 — Partição P2: Consulta Não Encontrada
-`DELETE /api/consulta/:9999
+```json
+DELETE /api/consulta/:9999
 
 {
     "erro": "Consulta não encontrada."
-}`
+}
+```
 **Resultado esperado:** ```404 Not Found``` — Consulta não encontrada
