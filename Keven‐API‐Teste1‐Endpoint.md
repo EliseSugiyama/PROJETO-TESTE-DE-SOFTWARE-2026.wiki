@@ -3,10 +3,10 @@
 **Aluno:** Keven Régio
 
 ## Endpoint
-POST /api/usuario/cadastrar
+POST /api/usuario/login
 
 ## Descrição
-Responsável pelo cadastro de novos usuários no sistema FamilyCare.
+Responsável pela autenticação de usuários no sistema FamilyCare.
 
 ## Requisição
 
@@ -20,28 +20,31 @@ Responsável pelo cadastro de novos usuários no sistema FamilyCare.
 
 ```json
 {
-  "nome": "string",
   "email": "string",
-  "senha": "string (mínimo 6 caracteres)"
+  "senha": "string"
 }
 ```
 
 ## Respostas
 
-**201 – Cadastro realizado com sucesso**
+**200 – Login realizado com sucesso**
 
 ```json
 {
-  "id_usuario": 4,
-  "nome": "Lucia",
-  "email": "lucia2@gmail.com"
+  "sucesso": true,
+  "usuario": {
+    "id_usuario": 2,
+    "nome": "lucia Costa",
+    "email": "lucia@gmail.com",
+    "funcao_subtitulo": "FamilyCare"
+  }
 }
 ```
 
-**409 – E-mail já cadastrado**
+**401 – Credenciais inválidas**
 
 ```json
 {
-  "erro": "E-mail já cadastrado."
+  "erro": "E-mail ou senha incorretos."
 }
 ```
