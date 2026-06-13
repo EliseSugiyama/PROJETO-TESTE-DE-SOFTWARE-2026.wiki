@@ -6,48 +6,45 @@
 Particionamento de Equivalência
 
 ## Endpoint Testado
-POST /api/usuario/cadastrar
+POST /api/usuario/login
 
 ## Casos de Teste
 
 | Caso de Teste | Partição | Descrição | Resultado Esperado |
 |---|---|---|---|
-| CT1 | Válida | Dados completos e válidos | 201 Created |
-| CT2 | Inválida | Email sem @ | 400 Bad Request |
-| CT3 | Inválida | Senha com menos de 6 caracteres | 400 Bad Request |
+| CT1 | Válida | Credenciais corretas | 200 OK |
+| CT2 | Inválida | Senha incorreta | 401 Unauthorized |
+| CT3 | Inválida | Email não cadastrado | 401 Unauthorized |
 
-## CT01 – Dados válidos
+## CT01 – Login válido
 
 ```json
 {
-  "nome": "Lucia",
   "email": "lucia2@gmail.com",
   "senha": "123456"
 }
 ```
 
-Resultado esperado: 201 Created
+Resultado esperado: 200 OK
 
-## CT02 – Email inválido
+## CT02 – Senha incorreta
 
 ```json
 {
-  "nome": "Vic",
-  "email": "vic2gmail.com",
+  "email": "lucia2@gmail.com",
+  "senha": "senhaerrada"
+}
+```
+
+Resultado esperado: 401 Unauthorized
+
+## CT03 – Email não cadastrado
+
+```json
+{
+  "email": "naoexiste@gmail.com",
   "senha": "123456"
 }
 ```
 
-Resultado esperado: 400 Bad Request
-
-## CT03 – Senha curta
-
-```json
-{
-  "nome": "Lucia",
-  "email": "lucia3@gmail.com",
-  "senha": "123"
-}
-```
-
-Resultado esperado: 400 Bad Request
+Resultado esperado: 401 Unauthorized
