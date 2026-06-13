@@ -15,7 +15,7 @@ Edição dos detalhes da consulta (RF2)
 | Ambiente          | Local (localhost)                 |
 | URL               | `http://localhost:3000`           |
 | Data de execução  | 12/06/2026                        |
-| Executor          | [seu nome]                        |
+| Executor          | Nicholas                          |
  
 ---
  
